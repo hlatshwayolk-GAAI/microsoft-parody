@@ -1,0 +1,13 @@
+"Task","Category","Date","Duration","Notes"
+"26/04/07 - 0023 google sheets intergration","task","4/7/2026","00:01:16","Still checking if this sheet can be automated"
+"26/04/01 - 001: Backend integration","task","4/7/2026","00:04:13","trying to get the google API function properly"
+"26/04/01 - 001: Backend integration","task","4/3/2026","00:00:12",""
+"pv 003: paving","task","4/3/2026","00:02:57",""
+"pv 003: paving","task","4/1/2026","00:00:09",""
+"Meeting","meeting","4/1/2026","00:00:02",""
+"26/04/01 - 002: API integration","task","4/1/2026","06:53:02","looking into the google's api for having the link to the google sheets for automated work
+"
+"No Work","nowork","4/1/2026","00:00:36",""
+"Admin","admin","4/1/2026","00:00:16",""
+"26/04/01 - 001: Backend integration","task","4/1/2026","00:01:01","Currently working on having the convex platform have my local code run on the cloud hosting my backend
+"
