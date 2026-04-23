@@ -68,7 +68,11 @@ function startBackendServer() {
 }
 
 app.whenReady().then(() => {
-  startBackendServer();
+  // In dev mode, the backend is already running via "npm run dev:backend"
+  const isDev = process.env.NODE_ENV === 'development';
+  if (!isDev) {
+    startBackendServer();
+  }
   createWindow();
 
   app.on('activate', () => {

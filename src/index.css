@@ -271,3 +271,7 @@ body {
 .ProseMirror blockquote { border-left: 4px solid #e5e7eb; padding-left: 1rem; color: #6b7280; font-style: italic; margin-bottom: 1rem; }
 .ProseMirror pre { background-color: #1f2937; color: #f9fafb; padding: 1rem; border-radius: 0.5rem; margin-bottom: 1rem; overflow-x: auto; }
 .ProseMirror code { font-family: monospace; background-color: #f3f4f6; padding: 0.2rem 0.4rem; border-radius: 0.25rem; }
+.ProseMirror table { border-collapse: collapse; width: 100%; margin-bottom: 1rem; }
+.ProseMirror td, .ProseMirror th { border: 1px solid #d1d5db; padding: 0.5rem 0.75rem; min-width: 80px; vertical-align: top; }
+.ProseMirror th { background-color: #f3f4f6; font-weight: 600; }
+.ProseMirror img { max-width: 100%; height: auto; border-radius: 4px; margin: 0.5rem 0; }
